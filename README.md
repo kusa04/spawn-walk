@@ -274,7 +274,8 @@ Street View(経緯は docs/decisions.md の項目 4・14)。
 ├── docs/             設計を変えた経緯、画面のモック(docs/mock/)
 ├── spike/            決める前に試した捨てコード(spike/routing/ は経路探索の候補の見比べ)
 ├── .github/          CI
-└── PROGRESS.md       ロードマップ
+├── PROGRESS.md       ロードマップ
+└── LEARNED.md        Dart / Flutter の学習ログ(`/mentor` が更新する)
 ```
 
 ## 開発環境
